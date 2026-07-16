@@ -1,2 +1,15 @@
-# DotNet-API-Practice
-REST API examples using ASP.NET Core
+# ASP.NET Core REST API Practice
+
+Collection of REST API examples built with ASP.NET Core.
+
+## Topics
+
+- CRUD APIs
+- Authentication
+- Entity Framework Core
+- SQL Server
+- Clean Architecture
+
+## Status
+
+Learning project.
